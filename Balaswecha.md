@@ -9,4 +9,8 @@
 *cd /usr/share/locale/en/LC_MESSAGES<br />
 *sudo msgfmt -o unity.mo /tmp/foo.po <br />
 *unity --replace
-<center><h1 color="red">Grub Customization: </h1></center>
+<center><h1 color="red">Grub Customization: </h1></center><br />
+<p>Type the following commands</p><br />
+<p>*cd /boot/grub/</p><br />
+<p>*nano grub.cfg</p><br />
+<p>Now customize your needs</p>
