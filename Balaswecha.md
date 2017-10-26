@@ -1,4 +1,4 @@
-<h1><u><b><i>Balaswecha Customization:</h1></u></b></i> <br />
+<h1 style="color:red"><u><b><i>Balaswecha Customization:</h1></u></b></i> <br />
                <h4><u>create temporary file /tmp/foo.po with root privilages:</u></h4><br />
 *sudo nano /tmp/foo.po
                <h4><u>add entry:</h4></u><br />
