@@ -6,6 +6,7 @@
 	<li>apt install dh-make devscripts</li>
 	<li>apt install git</li>
 	<li>apt install po4a</li>
+        <li>apt install dh-systemd</li>
 </ul>
 
 <b>Process:</b>
